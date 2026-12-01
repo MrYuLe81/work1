@@ -1,0 +1,1225 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#244e43"><title>나의 꿈 노트 · My Dream</title><style>*{box-sizing:border-box}body{margin:0;color:#183c35;background:#f1f5ed;font:18px/1.55 'DM Sans','Malgun Gothic',sans-serif;word-break:keep-all}header{max-width:1140px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:22px 30px;border-bottom:1px solid #bfd0bd}header b{font-size:22px}header b span{background:#254f40;color:white;display:inline-grid;place-items:center;width:36px;height:36px;border-radius:10px}header>span{font-size:15px;color:#426253}main{max-width:1080px;margin:24px auto 70px;padding:0 24px}nav{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}nav span{font-size:15px;padding:4px 11px;border-radius:30px;color:#506558}nav [aria-current]{color:white;background:#325d49}section{background:#fffef9;border:1px solid #c9d6c5;border-radius:24px;padding:clamp(22px,4vw,54px);box-shadow:0 8px 30px #284b3210}h1,h2,p{margin:0 0 14px}h1{font-size:clamp(32px,4.4vw,54px);line-height:1.18;letter-spacing:-.055em}h2{font-size:24px;margin-top:25px}p{color:#466350}.cover{display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:38px;min-height:370px}.book{background:repeating-linear-gradient(90deg,#163c33 0 3px,transparent 3px 7px) left/13px 100% no-repeat,#346a55;border:2px solid #295640;border-radius:6px 18px 18px 6px;box-shadow:4px 5px 0 #d5dfc2,7px 9px 0 #b7cbb2;transform:rotate(4deg);margin:15px auto;width:min(90%,275px);aspect-ratio:.81;display:grid;place-content:center;text-align:center;position:relative;color:#fff7d9}.book:before{content:'✧';color:#fbd760;font-size:60px;line-height:1}.book strong{font:italic bold 52px/1.05 Georgia,serif}.book:after{content:'';height:42px;width:13px;background:#f6b952;position:absolute;bottom:-14px;right:26px;clip-path:polygon(0 0,100% 0,100% 100%,50% 83%,0 100%)}label{display:block;font-weight:700;margin:16px 0 5px}input{width:min(100%,500px);border:1.5px solid #8da595;background:#fff;padding:12px 14px;border-radius:10px;font:inherit;color:inherit}button{font:inherit;font-weight:650;color:inherit;background:white;border:1px solid #b1c3b3;border-radius:12px;padding:10px 16px;cursor:pointer}button:hover{background:#ebf3e8}button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #d99013;outline-offset:3px}.primary{background:#245642;color:white;border-color:#245642}.primary:hover{background:#183e30}button:disabled{opacity:.48;cursor:default}.row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:20px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,185px),1fr));gap:9px;margin:14px 0}.grid button{text-align:left;min-height:51px}.group{background:#eff5e9}.active,[aria-pressed=true]{background:#e0efd6;border:2px solid #377456}.sub{font-size:15px;color:#4a6556}details{border-top:1px solid #d5dfd0;padding:12px 0}summary{cursor:pointer;font-weight:700}.picked{background:#eef3e4;padding:12px 15px;border-radius:12px}.picked button{margin:3px}.line{border-bottom:1px solid #d4ddce;padding:14px 0;font-size:clamp(24px,3.6vw,38px);overflow-wrap:anywhere}.line small{display:block;color:#54705c;font-size:16px}.line strong{color:#286747;text-decoration:underline;text-underline-offset:5px}.sample{background:#f2f4e8;border-radius:12px;padding:15px 19px}.final{border-left:6px solid #e8b34e;background:repeating-linear-gradient(#fffdf3 0 39px,#d8e1d4 40px);padding:14px 22px}.final .line{border:0}.en{font-family:'Atkinson Hyperlegible Next',Arial,sans-serif}#notice:not(:empty){position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#1b4335;color:white;padding:12px 20px;border-radius:12px;width:max-content;max-width:92vw;z-index:2}button,input{touch-action:manipulation}@media(max-width:640px){main{padding:0 12px;margin:15px auto}header{padding:14px}nav{gap:2px}nav span{font-size:13px;padding:3px 6px}.cover{grid-template-columns:1fr;min-height:0;gap:15px}.book{display:none}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.grid button{padding:9px;font-size:16px}section{border-radius:16px}h1{font-size:34px}.row{gap:8px}.primary{min-height:46px}}
+</style></head>
+<body><header><b><span aria-hidden="true">✎</span> 나의 꿈 노트</b><span>5학년 영어 · 12단원</span></header><main><nav aria-label="활동 순서" id="steps"></nav><section id="work"></section></main><div id="notice" role="status" aria-live="polite"></div><script>window.groups=[];</script><script>window.groups.push(
+  {
+    title: "동물·자연", icon: "🌿",
+    common: [
+      ["동물 관찰하기","watching animals"],
+      ["동물 사진 찍기","taking pictures of animals"],
+      ["동물 그림 그리기","drawing animals"],
+      ["동물 책 읽기","reading books about animals"],
+      ["자연 영상 보기","watching nature videos"],
+      ["숲길 걷기","walking in the woods"],
+      ["새소리 듣기","listening to birds"],
+      ["생물 이름 알아보기","learning the names of plants and animals"],
+      ["관찰한 것 기록하기","writing down what I see"],
+      ["자연 퀴즈 풀기","doing nature quizzes"]
+    ],
+    jobs: [
+      {
+        ko: "수의사", en: "a vet",
+        items: [
+          ["강아지와 놀기","playing with dogs"],
+          ["고양이와 놀기","playing with cats"],
+          ["반려동물 밥 주기","feeding pets"],
+          ["반려동물 털 빗겨 주기","brushing pets"],
+          ["동물의 몸 알아보기","learning about animals' bodies"],
+          ["강아지 산책시키기","walking dogs"],
+          ["동물병원 놀이하기","playing vet"],
+          ["동물의 기분 살피기","figuring out how animals feel"],
+          ["동물 돌봄 영상 보기","watching videos about pet care"],
+          ["동물 인형 돌보기","taking care of stuffed animals"]
+        ]
+      },
+      {
+        ko: "반려동물 훈련사", en: "a pet trainer",
+        items: [
+          ["강아지에게 신호 보내기","giving dogs signals"],
+          ["강아지와 공놀이하기","playing ball with dogs"],
+          ["강아지 이름 부르기","calling dogs by name"],
+          ["강아지와 달리기","running with dogs"],
+          ["반려동물 장난감 만들기","making pet toys"],
+          ["강아지 행동 살펴보기","watching how dogs act"],
+          ["강아지에게 간식 주기","giving dogs treats"],
+          ["강아지와 숨바꼭질하기","playing hide-and-seek with dogs"],
+          ["강아지 훈련 영상 보기","watching dog training videos"],
+          ["강아지 칭찬하기","praising dogs"]
+        ]
+      },
+      {
+        ko: "사육사", en: "a zookeeper",
+        items: [
+          ["동물원에 가기","going to the zoo"],
+          ["동물 먹이 알아보기","learning what animals eat"],
+          ["동물 발자국 비교하기","comparing animal tracks"],
+          ["동물 울음소리 흉내 내기","making animal sounds"],
+          ["동물이 쉬는 모습 보기","watching animals rest"],
+          ["동물 모형 모으기","collecting toy animals"],
+          ["동물 우리 모형 만들기","building model animal enclosures"],
+          ["동물 가족 알아보기","learning about animal families"],
+          ["아기 동물 영상 보기","watching videos of baby animals"],
+          ["동물 소개 카드 만들기","making animal fact cards"]
+        ]
+      },
+      {
+        ko: "해양생물학자", en: "a marine biologist",
+        items: [
+          ["수족관에 가기","going to the aquarium"],
+          ["바닷가 걷기","walking on the beach"],
+          ["조개껍데기 모으기","collecting seashells"],
+          ["물고기 그리기","drawing fish"],
+          ["고래 소리 듣기","listening to whale sounds"],
+          ["바다거북 영상 보기","watching sea turtle videos"],
+          ["바닷속 지도 그리기","drawing underwater maps"],
+          ["갯벌 생물 찾기","looking for animals on mudflats"],
+          ["물고기 이름 맞히기","guessing the names of fish"],
+          ["바다 생물 모형 만들기","making models of sea animals"]
+        ]
+      },
+      {
+        ko: "식물학자", en: "a botanist",
+        items: [
+          ["씨앗 심기","planting seeds"],
+          ["화분에 물 주기","watering plants"],
+          ["나뭇잎 모으기","collecting leaves"],
+          ["꽃 이름 알아보기","learning flower names"],
+          ["새싹 관찰하기","watching sprouts grow"],
+          ["잎 모양 비교하기","comparing leaf shapes"],
+          ["식물 키 재기","measuring plants"],
+          ["꽃 사진 찍기","taking pictures of flowers"],
+          ["텃밭 가꾸기","growing vegetables"],
+          ["식물 일기 쓰기","keeping a plant diary"]
+        ]
+      }
+    ]
+  },
+  {
+    title: "그림·디자인", icon: "🎨",
+    common: [
+      ["그림 그리기","drawing pictures"],
+      ["색칠하기","coloring"],
+      ["색 섞기","mixing colors"],
+      ["스케치북 꾸미기","decorating my sketchbook"],
+      ["재미있는 모양 찾기","finding interesting shapes"],
+      ["작품 구경하기","looking at art"],
+      ["종이 오리기","cutting out paper shapes"],
+      ["아이디어 그려 보기","sketching my ideas"],
+      ["친구에게 작품 보여 주기","showing my art to friends"],
+      ["색연필로 꾸미기","decorating with colored pencils"]
+    ],
+    jobs: [
+      {
+        ko: "웹툰 작가", en: "a webtoon artist",
+        items: [
+          ["만화책 읽기","reading comics"],
+          ["네 컷 만화 그리기","drawing four-panel comics"],
+          ["말풍선 채우기","filling in speech bubbles"],
+          ["웃긴 표정 그리기","drawing funny faces"],
+          ["만화 주인공 만들기","creating comic characters"],
+          ["이야기 결말 바꾸기","changing story endings"],
+          ["등장인물 이름 짓기","naming characters"],
+          ["만화 제목 짓기","giving my comics titles"],
+          ["친구를 만화로 그리기","drawing my friends as cartoons"],
+          ["다음 장면 상상하기","imagining the next scene"]
+        ]
+      },
+      {
+        ko: "캐릭터 디자이너", en: "a character designer",
+        items: [
+          ["동물을 캐릭터로 그리기","drawing animal characters"],
+          ["캐릭터 옷 바꾸기","changing my characters' outfits"],
+          ["눈 모양 그리기","drawing different eyes"],
+          ["캐릭터 이름 짓기","naming my characters"],
+          ["마스코트 만들기","making mascots"],
+          ["이모티콘 그리기","drawing emojis"],
+          ["캐릭터 스티커 만들기","making character stickers"],
+          ["캐릭터 모자 꾸미기","decorating hats for my characters"],
+          ["로봇 캐릭터 만들기","creating robot characters"],
+          ["나만의 괴물 그리기","drawing my own monsters"]
+        ]
+      },
+      {
+        ko: "패션 디자이너", en: "a fashion designer",
+        items: [
+          ["옷 그리기","drawing clothes"],
+          ["옷 색깔 맞추기","matching outfit colors"],
+          ["무늬 만들기","making patterns"],
+          ["인형 옷 꾸미기","decorating doll clothes"],
+          ["모자 그리기","drawing hats"],
+          ["운동화 꾸미기","decorating sneakers"],
+          ["옷감 만져 보기","feeling different fabrics"],
+          ["종이 인형 옷 만들기","making clothes for paper dolls"],
+          ["가방 디자인하기","designing bags"],
+          ["내가 입고 싶은 옷 고르기","choosing clothes to wear"]
+        ]
+      },
+      {
+        ko: "그림책 작가", en: "a picture book author",
+        items: [
+          ["그림책 읽기","reading picture books"],
+          ["이야기 듣기","listening to stories"],
+          ["표지 그리기","drawing book covers"],
+          ["동물 주인공 만들기","creating animal heroes"],
+          ["짧은 이야기 쓰기","writing short stories"],
+          ["종이책 만들기","making paper books"],
+          ["그림 순서 정하기","putting pictures in order"],
+          ["장면에 어울리는 색 고르기","choosing colors for a scene"],
+          ["동생에게 책 읽어 주기","reading to my younger sibling"],
+          ["그림에 제목 붙이기","giving my pictures titles"]
+        ]
+      },
+      {
+        ko: "공간 디자이너", en: "an interior designer",
+        items: [
+          ["내 방 꾸미기","decorating my room"],
+          ["가구 배치 바꾸기","moving furniture around"],
+          ["방 도면 그리기","drawing floor plans"],
+          ["미니어처 방 만들기","building miniature rooms"],
+          ["벽지 무늬 고르기","choosing wallpaper patterns"],
+          ["책상 정리하기","organizing my desk"],
+          ["멋진 가게 구경하기","exploring cool shops"],
+          ["꿈의 놀이터 그리기","drawing my dream playground"],
+          ["블록으로 교실 만들기","building classrooms with blocks"],
+          ["조명 색깔 고르기","choosing colors for lights"]
+        ]
+      }
+    ]
+  },
+  {
+    title: "음악·무대", icon: "🎵",
+    common: [
+      ["음악 듣기","listening to music"],
+      ["노래 따라 부르기","singing along to songs"],
+      ["박수로 박자 맞추기","clapping to the beat"],
+      ["공연 보기","watching performances"],
+      ["좋아하는 곡 고르기","picking my favorite songs"],
+      ["친구와 연습하기","practicing with friends"],
+      ["무대 영상 보기","watching videos of live shows"],
+      ["소리 흉내 내기","copying sounds"],
+      ["음악에 맞춰 움직이기","moving to music"],
+      ["사람들 앞에서 공연하기","performing for others"]
+    ],
+    jobs: [
+      {
+        ko: "가수", en: "a singer",
+        items: [
+          ["마이크로 노래하기","singing into a microphone"],
+          ["높은음 내 보기","singing high notes"],
+          ["화음 맞추기","singing in harmony"],
+          ["노래 가사 외우기","learning song lyrics"],
+          ["내 목소리 녹음하기","recording my voice"],
+          ["노래방에서 노래하기","singing karaoke"],
+          ["듀엣으로 노래하기","singing duets"],
+          ["영어 노래 부르기","singing English songs"],
+          ["후렴 따라 부르기","singing along to the chorus"],
+          ["가족에게 노래 들려주기","singing for my family"]
+        ]
+      },
+      {
+        ko: "피아니스트", en: "a pianist",
+        items: [
+          ["피아노 치기","playing the piano"],
+          ["건반으로 멜로디 찾기","finding tunes on the piano"],
+          ["악보 읽기","reading music"],
+          ["양손으로 연주하기","playing with both hands"],
+          ["좋아하는 곡 연주하기","playing my favorite songs"],
+          ["친구 반주해 주기","playing the piano for a friend to sing along"],
+          ["피아노 연주 듣기","listening to piano music"],
+          ["낮은음과 높은음 비교하기","comparing low and high notes"],
+          ["짧은 곡 외워 치기","playing short songs from memory"],
+          ["건반 두드리며 작곡하기","making up songs on the piano"]
+        ]
+      },
+      {
+        ko: "드러머", en: "a drummer",
+        items: [
+          ["드럼 치기","playing the drums"],
+          ["책상에서 리듬 두드리기","tapping rhythms on my desk"],
+          ["발로 박자 맞추기","tapping my foot to the beat"],
+          ["리듬 따라 치기","copying rhythms"],
+          ["드럼 연주 듣기","listening to drum music"],
+          ["양손으로 다른 박자 치기","playing different beats with each hand"],
+          ["음악에 맞춰 드럼 치기","drumming along to music"],
+          ["컵으로 리듬 만들기","making rhythms with cups"],
+          ["밴드 공연 보기","watching bands play"],
+          ["나만의 리듬 만들기","making my own rhythms"]
+        ]
+      },
+      {
+        ko: "댄서", en: "a dancer",
+        items: [
+          ["춤추기","dancing"],
+          ["안무 따라 하기","copying dance routines"],
+          ["거울 보며 연습하기","practicing in front of a mirror"],
+          ["새로운 동작 만들기","making up dance moves"],
+          ["친구에게 춤 가르쳐 주기","teaching my friends to dance"],
+          ["단체 춤추기","dancing in a group"],
+          ["발동작 맞추기","matching my steps with others"],
+          ["춤 영상 찍기","filming dance videos"],
+          ["음악에 맞춰 점프하기","jumping to music"],
+          ["공연 대형 짜기","planning dance formations"]
+        ]
+      },
+      {
+        ko: "배우", en: "an actor",
+        items: [
+          ["역할놀이하기","role-playing"],
+          ["대사 읽기","reading lines"],
+          ["표정 따라 하기","copying facial expressions"],
+          ["인물 목소리 바꾸기","doing different character voices"],
+          ["연극 보기","watching plays"],
+          ["의상 입어 보기","trying on costumes"],
+          ["짧은 장면 연기하기","acting out short scenes"],
+          ["이야기 속 인물 흉내 내기","imitating story characters"],
+          ["즉흥극 하기","making up scenes as I act"],
+          ["친구와 대사 주고받기","practicing lines with friends"]
+        ]
+      }
+    ]
+  },
+  {
+    title: "운동·스포츠", icon: "⚽",
+    common: [
+      ["운동하기","exercising"],
+      ["몸풀기","warming up"],
+      ["친구와 연습하기","practicing with friends"],
+      ["스포츠 경기 보기","watching sports"],
+      ["팀 응원하기","cheering for my team"],
+      ["운동 규칙 배우기","learning the rules of sports"],
+      ["기록 재기","measuring my performance"],
+      ["운동장 달리기","running on the playground"],
+      ["운동 영상 보기","watching sports videos"],
+      ["팀 경기하기","playing team sports"]
+    ],
+    jobs: [
+      {
+        ko: "축구 선수", en: "a soccer player",
+        items: [
+          ["축구하기","playing soccer"],
+          ["공 차기","kicking a ball"],
+          ["패스하기","passing the ball"],
+          ["골 넣기","scoring goals"],
+          ["드리블하기","dribbling a soccer ball"],
+          ["골 막기","blocking shots"],
+          ["승부차기하기","taking penalty kicks"],
+          ["축구 묘기 따라 하기","trying soccer tricks"],
+          ["축구 선수 카드 모으기","collecting soccer cards"],
+          ["좋아하는 골 장면 다시 보기","rewatching my favorite goals"]
+        ]
+      },
+      {
+        ko: "야구 선수", en: "a baseball player",
+        items: [
+          ["야구하기","playing baseball"],
+          ["공 던지기","throwing a ball"],
+          ["글러브로 공 받기","catching a ball with a glove"],
+          ["방망이로 공 치기","hitting a ball with a bat"],
+          ["캐치볼하기","playing catch"],
+          ["베이스 달리기","running the bases"],
+          ["야구 점수 세기","keeping score in baseball"],
+          ["야구장에 가기","going to the ballpark"],
+          ["타격 자세 따라 하기","copying batting stances"],
+          ["응원가 부르기","singing team chants"]
+        ]
+      },
+      {
+        ko: "배구 선수", en: "a volleyball player",
+        items: [
+          ["배구하기","playing volleyball"],
+          ["서브 넣기","serving the ball"],
+          ["공 받아 올리기","bumping the ball"],
+          ["친구에게 토스하기","setting the ball for a friend"],
+          ["네트 너머로 공 보내기","hitting the ball over the net"],
+          ["점프 연습하기","practicing jumps"],
+          ["비치발리볼 보기","watching beach volleyball"],
+          ["랠리 이어 가기","keeping a rally going"],
+          ["풍선 배구하기","playing balloon volleyball"],
+          ["배구 선수 응원하기","cheering for volleyball players"]
+        ]
+      },
+      {
+        ko: "수영 선수", en: "a swimmer",
+        items: [
+          ["수영하기","swimming"],
+          ["물놀이하기","playing in the water"],
+          ["발차기하기","practicing swim kicks"],
+          ["물에 뜨기","floating in the water"],
+          ["자유형 연습하기","practicing freestyle"],
+          ["배영 연습하기","practicing backstroke"],
+          ["수영장에 가기","going to the pool"],
+          ["물속에서 눈 뜨기","opening my eyes underwater"],
+          ["수영 릴레이 보기","watching swimming relays"],
+          ["수영장에서 친구와 경주하기","racing my friends in the pool"]
+        ]
+      },
+      {
+        ko: "태권도 선수", en: "a taekwondo athlete",
+        items: [
+          ["태권도하기","practicing taekwondo"],
+          ["발차기 연습하기","practicing kicks"],
+          ["품새 외우기","learning taekwondo forms"],
+          ["균형 잡기","practicing my balance"],
+          ["구령에 맞춰 움직이기","moving on command"],
+          ["태권도 시범 보기","watching taekwondo demonstrations"],
+          ["도장에서 연습하기","training at the taekwondo gym"],
+          ["옆차기하기","doing side kicks"],
+          ["동작 연결하기","linking moves together"],
+          ["친구와 품새 맞추기","doing taekwondo forms in sync with friends"]
+        ]
+      }
+    ]
+  }
+);
+
+</script><script>window.groups.push(
+{
+  "title": "과학·우주",
+  "icon": "🔭",
+  "common": [
+    ["과학 실험하기", "doing science experiments"],
+    ["과학책 읽기", "reading science books"],
+    ["과학관에 가기", "visiting science museums"],
+    ["궁금한 점 질문하기", "asking questions"],
+    ["실험 결과 예상하기", "predicting what will happen in experiments"],
+    ["관찰 일지 쓰기", "keeping an observation journal"],
+    ["과학 영상 보기", "watching science videos"],
+    ["모형 만들기", "making models"],
+    ["과학 퀴즈 풀기", "taking science quizzes"],
+    ["발견한 것 설명하기", "explaining what I find"]
+  ],
+  "jobs": [
+    {
+      "ko": "과학자",
+      "en": "a scientist",
+      "items": [
+        ["자석으로 실험하기", "experimenting with magnets"],
+        ["색깔 물 섞기", "mixing colored water"],
+        ["얼음 녹는 모습 보기", "watching ice melt"],
+        ["돋보기로 관찰하기", "looking at things through a magnifying glass"],
+        ["물체 무게 재기", "weighing things"],
+        ["그림자 길이 재기", "measuring shadows"],
+        ["물에 뜨는 물건 찾기", "finding things that float"],
+        ["현미경 들여다보기", "looking through a microscope"],
+        ["실험 순서 정하기", "planning the steps of an experiment"],
+        ["실험 결과 비교하기", "comparing experiment results"]
+      ]
+    },
+    {
+      "ko": "천문학자",
+      "en": "an astronomer",
+      "items": [
+        ["별 보기", "looking at the stars"],
+        ["별자리 찾기", "finding constellations"],
+        ["달 관찰하기", "watching the moon"],
+        ["망원경으로 보기", "looking through a telescope"],
+        ["행성 이름 맞히기", "guessing the names of planets"],
+        ["밤하늘 그리기", "drawing the night sky"],
+        ["달 모양 기록하기", "recording the shape of the moon"],
+        ["우주 사진 보기", "looking at pictures of space"],
+        ["별자리 이야기 읽기", "reading stories about constellations"],
+        ["천문대에 가기", "visiting observatories"]
+      ]
+    },
+    {
+      "ko": "우주 비행사",
+      "en": "an astronaut",
+      "items": [
+        ["로켓 모형 만들기", "building model rockets"],
+        ["우주선 그리기", "drawing spaceships"],
+        ["우주 생활 영상 보기", "watching videos about life in space"],
+        ["우주복 그리기", "drawing spacesuits"],
+        ["종이 로켓 날리기", "launching paper rockets"],
+        ["행성 탐험 상상하기", "imagining trips to other planets"],
+        ["우주 정거장 내부 구경하기", "seeing what a space station looks like inside"],
+        ["무중력 영상 보기", "watching videos of people floating in space"],
+        ["우주 탐험 놀이하기", "pretending to explore space"],
+        ["우주에서 먹고 싶은 음식 고르기", "choosing food for a space trip"]
+      ]
+    },
+    {
+      "ko": "기상 연구원",
+      "en": "a weather scientist",
+      "items": [
+        ["구름 보기", "watching clouds"],
+        ["날씨 기록하기", "keeping a weather diary"],
+        ["온도 재기", "measuring the temperature"],
+        ["바람 방향 살피기", "checking which way the wind blows"],
+        ["비 오는 소리 듣기", "listening to the rain"],
+        ["날씨 지도 보기", "looking at weather maps"],
+        ["내일 날씨 예상하기", "predicting tomorrow’s weather"],
+        ["구름 모양 그리기", "drawing cloud shapes"],
+        ["계절 사진 비교하기", "comparing photos of different seasons"],
+        ["날씨 방송 보기", "watching weather reports"]
+      ]
+    },
+    {
+      "ko": "공룡 연구자",
+      "en": "a paleontologist",
+      "items": [
+        ["공룡 이름 알아보기", "learning dinosaur names"],
+        ["공룡 뼈 모형 맞추기", "putting together model dinosaur skeletons"],
+        ["화석 구경하기", "looking at fossils"],
+        ["공룡 그리기", "drawing dinosaurs"],
+        ["공룡 발자국 비교하기", "comparing dinosaur footprints"],
+        ["공룡 책 읽기", "reading books about dinosaurs"],
+        ["점토로 화석 만들기", "making clay fossils"],
+        ["자연사 박물관에 가기", "visiting natural history museums"],
+        ["공룡 크기 비교하기", "comparing dinosaur sizes"],
+        ["공룡이 살던 곳 상상하기", "imagining where dinosaurs lived"]
+      ]
+    }
+  ]
+},
+{
+  "title": "컴퓨터·게임·로봇",
+  "icon": "🤖",
+  "common": [
+    ["컴퓨터 사용하기", "using computers"],
+    ["퍼즐 풀기", "solving puzzles"],
+    ["블록 코딩하기", "coding with blocks"],
+    ["새로운 기능 써 보기", "trying out new features"],
+    ["규칙 찾기", "finding patterns"],
+    ["어려운 문제 풀기", "solving hard problems"],
+    ["친구와 아이디어 나누기", "sharing ideas with my friends"],
+    ["설명 영상 보기", "watching how-to videos"],
+    ["잘못된 부분 찾아 고치기", "finding and fixing mistakes"],
+    ["만든 것 시험해 보기", "testing things I make"]
+  ],
+  "jobs": [
+    {
+      "ko": "게임 개발자",
+      "en": "a game developer",
+      "items": [
+        ["게임하기", "playing games"],
+        ["게임 지도 그리기", "drawing game maps"],
+        ["게임 규칙 바꾸기", "changing game rules"],
+        ["캐릭터 움직이기", "moving game characters"],
+        ["게임 아이템 만들기", "making game items"],
+        ["게임 배경 고르기", "choosing game backgrounds"],
+        ["점수 정하기", "deciding how many points to give"],
+        ["게임 레벨 만들기", "creating game levels"],
+        ["보드게임 만들기", "making board games"],
+        ["친구에게 게임 방법 설명하기", "explaining games to my friends"]
+      ]
+    },
+    {
+      "ko": "프로그래머",
+      "en": "a programmer",
+      "items": [
+        ["간단한 앱 만들기", "making simple apps"],
+        ["명령어 조합하기", "putting commands together"],
+        ["캐릭터에 명령 내리기", "giving commands to characters"],
+        ["미로 길 찾기", "finding my way through mazes"],
+        ["반복되는 동작 만들기", "making actions repeat"],
+        ["숫자 게임 만들기", "making number games"],
+        ["버튼 만들기", "making buttons"],
+        ["프로그램 실행하기", "running programs"],
+        ["코딩 문제 풀기", "solving coding problems"],
+        ["나만의 계산기 만들기", "making my own calculator"]
+      ]
+    },
+    {
+      "ko": "로봇 공학자",
+      "en": "a robotics engineer",
+      "items": [
+        ["로봇 조립하기", "putting robots together"],
+        ["로봇 움직이기", "making robots move"],
+        ["로봇 팔 그리기", "drawing robot arms"],
+        ["블록으로 기계 만들기", "building machines with blocks"],
+        ["바퀴 달기", "adding wheels"],
+        ["리모컨으로 조종하기", "using a remote control"],
+        ["로봇 축구 보기", "watching robot soccer"],
+        ["로봇 이름 짓기", "naming robots"],
+        ["센서로 불 켜기", "using a sensor to turn on a light"],
+        ["집안일 돕는 로봇 상상하기", "imagining robots that help at home"]
+      ]
+    },
+    {
+      "ko": "애니메이터",
+      "en": "an animator",
+      "items": [
+        ["애니메이션 보기", "watching cartoons"],
+        ["움직이는 그림 만들기", "making pictures move"],
+        ["캐릭터 걷는 모습 그리기", "drawing characters walking"],
+        ["표정 바꾸기", "changing characters’ expressions"],
+        ["배경 그리기", "drawing backgrounds"],
+        ["종이 넘김 만화 만들기", "making flipbooks"],
+        ["장면 순서 바꾸기", "putting scenes in a new order"],
+        ["인형을 움직여 촬영하기", "making stop-motion videos with dolls"],
+        ["효과음 넣기", "adding sound effects"],
+        ["짧은 영상 반복 재생하기", "playing short videos on repeat"]
+      ]
+    },
+    {
+      "ko": "프로게이머",
+      "en": "a professional gamer",
+      "items": [
+        ["팀 게임하기", "playing team games"],
+        ["전략 짜기", "planning strategies"],
+        ["경기 다시 보기", "watching game replays"],
+        ["팀원과 의논하기", "talking things over with my team"],
+        ["캐릭터 고르기", "choosing characters"],
+        ["게임 대회 보기", "watching gaming tournaments"],
+        ["친구와 협동하기", "working with my friends"],
+        ["지도에서 길 찾기", "finding my way on a map"],
+        ["연습 경기하기", "playing practice matches"],
+        ["좋아하는 선수 응원하기", "cheering for my favorite players"]
+      ]
+    }
+  ]
+},
+{
+  "title": "방송·영상·이야기",
+  "icon": "🎬",
+  "common": [
+    ["이야기 듣기", "listening to stories"],
+    ["사람들 관찰하기", "watching people"],
+    ["재미있는 장면 찾기", "finding interesting scenes"],
+    ["사진 찍기", "taking pictures"],
+    ["영상 보기", "watching videos"],
+    ["아이디어 메모하기", "writing down ideas"],
+    ["제목 짓기", "thinking of titles"],
+    ["친구에게 질문하기", "asking my friends questions"],
+    ["사람들 앞에서 말하기", "speaking in front of people"],
+    ["내 생각 이야기하기", "sharing my thoughts"]
+  ],
+  "jobs": [
+    {
+      "ko": "아나운서",
+      "en": "an announcer",
+      "items": [
+        ["소리 내어 읽기", "reading aloud"],
+        ["뉴스 보기", "watching the news"],
+        ["마이크로 말하기", "speaking into a microphone"],
+        ["학교 소식 전하기", "sharing school news"],
+        ["내 목소리 녹음하기", "recording my voice"],
+        ["발음 연습하기", "practicing pronunciation"],
+        ["방송 대본 읽기", "reading broadcast scripts"],
+        ["친구 이름 소개하기", "introducing my friends by name"],
+        ["라디오 듣기", "listening to the radio"],
+        ["학교 행사 진행하기", "hosting school events"]
+      ]
+    },
+    {
+      "ko": "영상 편집자",
+      "en": "a video editor",
+      "items": [
+        ["동영상 자르기", "trimming videos"],
+        ["자막 넣기", "adding captions"],
+        ["배경 음악 고르기", "choosing background music"],
+        ["장면 순서 바꾸기", "putting scenes in a new order"],
+        ["사진으로 영상 만들기", "making videos from photos"],
+        ["효과음 고르기", "choosing sound effects"],
+        ["영상 속도 바꾸기", "changing the speed of videos"],
+        ["재미있는 장면 모으기", "collecting funny clips"],
+        ["시작 화면 만들기", "making title screens"],
+        ["완성 영상 함께 보기", "watching finished videos together"]
+      ]
+    },
+    {
+      "ko": "영화감독",
+      "en": "a film director",
+      "items": [
+        ["영화 보기", "watching movies"],
+        ["짧은 영화 찍기", "making short films"],
+        ["촬영 장소 찾기", "finding places to film"],
+        ["배우 역할 정하기", "choosing roles for actors"],
+        ["장면 그려 보기", "sketching scenes"],
+        ["소품 고르기", "choosing props"],
+        ["카메라 각도 바꾸기", "changing camera angles"],
+        ["이야기 결말 만들기", "making up story endings"],
+        ["친구에게 장면 설명하기", "explaining scenes to my friends"],
+        ["영화 포스터 만들기", "making movie posters"]
+      ]
+    },
+    {
+      "ko": "소설가",
+      "en": "a novelist",
+      "items": [
+        ["책 읽기", "reading books"],
+        ["일기 쓰기", "keeping a diary"],
+        ["등장인물 만들기", "creating characters"],
+        ["상상의 나라 그리기", "drawing imaginary worlds"],
+        ["이야기 이어 쓰기", "writing what happens next in a story"],
+        ["대화문 쓰기", "writing dialogue"],
+        ["첫 문장 만들기", "writing opening sentences"],
+        ["반전 상상하기", "thinking of surprise endings"],
+        ["다른 결말 쓰기", "writing different endings"],
+        ["내가 쓴 글 읽어 주기", "reading my stories to others"]
+      ]
+    },
+    {
+      "ko": "콘텐츠 크리에이터",
+      "en": "a content creator",
+      "items": [
+        ["짧은 영상 찍기", "filming short videos"],
+        ["취미 소개하기", "talking about my hobbies"],
+        ["장난감 소개하기", "showing people my toys"],
+        ["게임 방법 보여 주기", "showing people how to play games"],
+        ["요리 과정 찍기", "filming the steps of a recipe"],
+        ["촬영 배경 꾸미기", "decorating the background for videos"],
+        ["영상 대본 쓰기", "writing video scripts"],
+        ["표지 사진 고르기", "choosing cover photos"],
+        ["친구와 공동 촬영하기", "making videos with my friends"],
+        ["영상에 목소리 넣기", "adding my voice to videos"]
+      ]
+    }
+  ]
+},
+{
+  "title": "건강·안전",
+  "icon": "🩺",
+  "common": [
+    ["사람 돕기", "helping people"],
+    ["친구 이야기 듣기", "listening to my friends"],
+    ["몸의 구조 알아보기", "learning about the body"],
+    ["안전 표지 찾기", "finding safety signs"],
+    ["건강 퀴즈 풀기", "taking health quizzes"],
+    ["안내문 읽기", "reading instructions"],
+    ["역할놀이하기", "role-playing"],
+    ["팀으로 활동하기", "working in a team"],
+    ["필요한 물건 챙기기", "gathering supplies"],
+    ["배운 방법 설명하기", "explaining how to do things I have learned"]
+  ],
+  "jobs": [
+    {
+      "ko": "의사",
+      "en": "a doctor",
+      "items": [
+        ["병원 놀이하기", "playing doctor"],
+        ["심장 소리 들어 보기", "listening to heartbeats"],
+        ["뼈 모형 맞추기", "putting together model skeletons"],
+        ["건강한 습관 알아보기", "learning about healthy habits"],
+        ["인체 그림 그리기", "drawing the human body"],
+        ["손 씻는 방법 배우기", "learning how to wash my hands"],
+        ["눈의 구조 보기", "looking at the parts of the eye"],
+        ["인체 책 읽기", "reading books about the body"],
+        ["건강 포스터 만들기", "making health posters"],
+        ["진료 도구 이름 알아보기", "learning the names of medical tools"]
+      ]
+    },
+    {
+      "ko": "간호사",
+      "en": "a nurse",
+      "items": [
+        ["아픈 친구 챙기기", "caring for sick friends"],
+        ["체온 재기", "taking temperatures"],
+        ["인형에 붕대 감기", "putting bandages on dolls"],
+        ["기분 물어보기", "asking people how they feel"],
+        ["손 씻기 노래 부르기", "singing handwashing songs"],
+        ["건강 일지 쓰기", "keeping a health diary"],
+        ["위로하는 말 건네기", "saying kind words to comfort people"],
+        ["병원 그림책 읽기", "reading picture books about hospitals"],
+        ["돌봄 놀이하기", "pretending to care for patients"],
+        ["친구에게 휴식 공간 마련해 주기", "making a place for my friends to rest"]
+      ]
+    },
+    {
+      "ko": "응급구조사",
+      "en": "a paramedic",
+      "items": [
+        ["응급처치 배우기", "learning first aid"],
+        ["구급차 관찰하기", "looking at ambulances"],
+        ["구급함 꾸리기", "packing first aid kits"],
+        ["도움 요청 연습하기", "practicing how to ask for help"],
+        ["위치 설명하기", "explaining where I am"],
+        ["구조 훈련 영상 보기", "watching rescue drill videos"],
+        ["응급 신고 역할놀이하기", "pretending to make emergency calls"],
+        ["손 씻고 밴드 붙이기", "washing my hands and putting on a bandage"],
+        ["안전 교육 체험하기", "trying safety activities"],
+        ["짝과 구조 요청 신호 연습하기", "practicing signals for help with a partner"]
+      ]
+    },
+    {
+      "ko": "소방관",
+      "en": "a firefighter",
+      "items": [
+        ["소방차 보기", "looking at fire trucks"],
+        ["소방서 견학하기", "visiting fire stations"],
+        ["대피 훈련하기", "practicing fire drills"],
+        ["비상구 찾기", "finding emergency exits"],
+        ["소방 장비 구경하기", "looking at firefighting equipment"],
+        ["대피 경로 그리기", "drawing escape routes"],
+        ["소방차 모형 만들기", "making model fire trucks"],
+        ["안전 체험관 가기", "visiting safety education centers"],
+        ["소방관 이야기 읽기", "reading stories about firefighters"],
+        ["화재 예방 포스터 그리기", "drawing fire safety posters"]
+      ]
+    },
+    {
+      "ko": "경찰관",
+      "en": "a police officer",
+      "items": [
+        ["탐정 놀이하기", "playing detective"],
+        ["단서 찾기", "looking for clues"],
+        ["길 알려 주기", "giving directions"],
+        ["교통 표지 맞히기", "guessing what traffic signs mean"],
+        ["관찰한 모습 설명하기", "describing what I see"],
+        ["길 잃은 사람 돕는 역할놀이하기", "pretending to help someone who is lost"],
+        ["교통안전 퀴즈 풀기", "taking road safety quizzes"],
+        ["사건 순서 맞히기", "putting events in order"],
+        ["경찰차 그리기", "drawing police cars"],
+        ["안전한 통학로 찾기", "finding safe routes to school"]
+      ]
+    }
+  ]
+}
+);
+</script><script>window.groups.push(
+{
+  "title": "음식·요리",
+  "icon": "🥄",
+  "common": [
+    ["요리하기", "cooking"],
+    ["음식 맛보기", "tasting food"],
+    ["재료 고르기", "choosing ingredients"],
+    ["요리 영상 보기", "watching cooking videos"],
+    ["냄새 맡아 보기", "smelling food"],
+    ["가족과 요리하기", "cooking with my family"],
+    ["음식 사진 찍기", "taking pictures of food"],
+    ["재료 이름 알아보기", "learning the names of ingredients"],
+    ["식탁 차리기", "setting the table"],
+    ["만든 음식 나누기", "sharing the food I make"]
+  ],
+  "jobs": [
+    {
+      "ko": "요리사",
+      "en": "a chef",
+      "items": [
+        ["달걀 요리하기", "cooking eggs"],
+        ["볶음밥 만들기", "making fried rice"],
+        ["샌드위치 만들기", "making sandwiches"],
+        ["채소 씻기", "washing vegetables"],
+        ["소스 섞기", "mixing sauces"],
+        ["맛 비교하기", "comparing flavors"],
+        ["국수 요리하기", "cooking noodles"],
+        ["접시에 예쁘게 담기", "arranging food on a plate"],
+        ["새로운 메뉴 생각하기", "thinking of new dishes"],
+        ["요리 순서 정하기", "planning the steps of a recipe"]
+      ]
+    },
+    {
+      "ko": "제빵사",
+      "en": "a baker",
+      "items": [
+        ["빵 만들기", "making bread"],
+        ["반죽하기", "kneading dough"],
+        ["빵 모양 만들기", "shaping dough"],
+        ["밀가루 무게 재기", "weighing flour"],
+        ["반죽 부푸는 모습 보기", "watching dough rise"],
+        ["빵 냄새 맡기", "smelling fresh bread"],
+        ["빵집 구경하기", "visiting bakeries"],
+        ["빵에 잼 바르기", "spreading jam on bread"],
+        ["샌드위치 빵 고르기", "choosing bread for sandwiches"],
+        ["빵 종류 알아보기", "learning about different kinds of bread"]
+      ]
+    },
+    {
+      "ko": "케이크 디자이너",
+      "en": "a cake designer",
+      "items": [
+        ["케이크 꾸미기", "decorating cakes"],
+        ["과일 올리기", "putting fruit on cakes"],
+        ["크림 바르기", "spreading frosting"],
+        ["초콜릿 글씨 쓰기", "writing with chocolate"],
+        ["생일 케이크 그리기", "drawing birthday cakes"],
+        ["크림 색깔 고르기", "choosing frosting colors"],
+        ["컵케이크 꾸미기", "decorating cupcakes"],
+        ["과자 집 만들기", "making cookie houses"],
+        ["케이크 상자 꾸미기", "decorating cake boxes"],
+        ["가족 생일상 준비하기", "setting the table for family birthdays"]
+      ]
+    },
+    {
+      "ko": "음료 개발자",
+      "en": "a drink developer",
+      "items": [
+        ["과일 주스 만들기", "making fruit juice"],
+        ["스무디 만들기", "making smoothies"],
+        ["과일 맛 섞어 보기", "mixing fruit flavors"],
+        ["음료 색 비교하기", "comparing drink colors"],
+        ["음료 이름 짓기", "naming drinks"],
+        ["컵 꾸미기", "decorating cups"],
+        ["레몬에이드 만들기", "making lemonade"],
+        ["얼음 모양 고르기", "choosing ice cube shapes"],
+        ["음료 메뉴판 그리기", "designing drink menus"],
+        ["친구에게 맛 물어보기", "asking friends how my drinks taste"]
+      ]
+    },
+    {
+      "ko": "영양사",
+      "en": "a dietitian",
+      "items": [
+        ["식단 짜기", "planning meals"],
+        ["급식 메뉴 살펴보기", "checking the school lunch menu"],
+        ["과일 고르기", "choosing fruit"],
+        ["채소 색깔 분류하기", "sorting vegetables by color"],
+        ["음식 재료표 읽기", "reading ingredient lists"],
+        ["건강 간식 만들기", "making healthy snacks"],
+        ["제철 음식 알아보기", "learning about foods in season"],
+        ["음식 그림 카드 만들기", "making food picture cards"],
+        ["골고루 담은 도시락 꾸미기", "packing balanced lunches"],
+        ["새 급식 메뉴 생각하기", "thinking of new school lunches"]
+      ]
+    }
+  ]
+},
+{
+  "title": "여행·교통",
+  "icon": "🚆",
+  "common": [
+    ["여행하기", "traveling"],
+    ["지도 보기", "looking at maps"],
+    ["새로운 장소 가기", "visiting new places"],
+    ["길 찾기", "finding my way"],
+    ["여행 계획 짜기", "planning trips"],
+    ["여행 사진 보기", "looking at travel photos"],
+    ["다른 지역 알아보기", "learning about other places"],
+    ["이동 경로 그리기", "drawing routes on maps"],
+    ["창밖 풍경 보기", "looking out the window"],
+    ["가족에게 길 설명하기", "giving my family directions"]
+  ],
+  "jobs": [
+    {
+      "ko": "여행 작가",
+      "en": "a travel writer",
+      "items": [
+        ["여행 일기 쓰기", "keeping a travel journal"],
+        ["엽서 쓰기", "writing postcards"],
+        ["여행 사진에 제목 붙이기", "naming my travel photos"],
+        ["맛집 기록하기", "writing about good restaurants"],
+        ["풍경 묘사하기", "describing the scenery"],
+        ["여행책 읽기", "reading travel books"],
+        ["기념품 이야기 쓰기", "writing about souvenirs"],
+        ["여행 앨범 만들기", "making travel albums"],
+        ["기억에 남는 장소 소개하기", "telling people about places I remember"],
+        ["여행지에서 본 것 그리기", "drawing things I see on trips"]
+      ]
+    },
+    {
+      "ko": "여행 안내원",
+      "en": "a tour guide",
+      "items": [
+        ["명소 소개하기", "telling people about famous places"],
+        ["친구에게 길 알려 주기", "giving friends directions"],
+        ["지역 이야기 듣기", "listening to local stories"],
+        ["박물관 둘러보기", "exploring museums"],
+        ["추천 장소 고르기", "choosing places to recommend"],
+        ["관광 지도 꾸미기", "decorating tourist maps"],
+        ["외국어 인사 배우기", "learning greetings in other languages"],
+        ["여행 순서 정하기", "planning which places to visit first"],
+        ["동네 명소 찾기", "finding interesting places in my neighborhood"],
+        ["길 안내 역할놀이하기", "pretending to give directions"]
+      ]
+    },
+    {
+      "ko": "항공기 조종사",
+      "en": "a pilot",
+      "items": [
+        ["비행기 보기", "watching airplanes"],
+        ["종이비행기 접기", "folding paper airplanes"],
+        ["비행기 모형 만들기", "making model airplanes"],
+        ["공항 구경하기", "visiting airports"],
+        ["비행 노선 찾기", "looking up flight routes"],
+        ["하늘 사진 찍기", "taking pictures of the sky"],
+        ["비행기 이착륙 영상 보기", "watching videos of planes taking off and landing"],
+        ["조종석 그림 보기", "looking at pictures of cockpits"],
+        ["비행 시뮬레이션 게임하기", "playing flight simulator games"],
+        ["비행기 종류 맞히기", "guessing airplane types"]
+      ]
+    },
+    {
+      "ko": "기관사",
+      "en": "a train driver",
+      "items": [
+        ["기차 타기", "riding trains"],
+        ["기차역 구경하기", "visiting train stations"],
+        ["노선도 읽기", "reading route maps"],
+        ["기차 모형 조립하기", "building model trains"],
+        ["철길 블록 연결하기", "connecting toy train tracks"],
+        ["역 이름 알아보기", "learning station names"],
+        ["기차 시간표 보기", "reading train schedules"],
+        ["안내 방송 따라 하기", "imitating train announcements"],
+        ["기차 여행 영상 보기", "watching train travel videos"],
+        ["기차 앞부분 그리기", "drawing the fronts of trains"]
+      ]
+    },
+    {
+      "ko": "선장",
+      "en": "a ship captain",
+      "items": [
+        ["배 타기", "riding boats"],
+        ["항구 구경하기", "visiting harbors"],
+        ["종이배 접기", "folding paper boats"],
+        ["배 모형 띄우기", "floating model boats"],
+        ["등대 찾아보기", "looking for lighthouses"],
+        ["섬 위치 찾기", "finding islands on maps"],
+        ["배의 종류 알아보기", "learning about different kinds of ships"],
+        ["바닷길 그리기", "drawing sea routes"],
+        ["쌍안경으로 멀리 보기", "looking through binoculars"],
+        ["항해 이야기 읽기", "reading sailing stories"]
+      ]
+    }
+  ]
+},
+{
+  "title": "교육·사람·언어",
+  "icon": "📚",
+  "common": [
+    ["친구 이야기 듣기", "listening to my friends"],
+    ["책 읽기", "reading books"],
+    ["질문하기", "asking questions"],
+    ["내 생각 말하기", "sharing my ideas"],
+    ["친구 돕기", "helping my friends"],
+    ["새로운 단어 배우기", "learning new words"],
+    ["함께 문제 풀기", "solving problems together"],
+    ["이야기 나누기", "talking with people"],
+    ["사람들 앞에서 발표하기", "speaking in front of others"],
+    ["친구에게 배운 것 설명하기", "explaining what I learn to my friends"]
+  ],
+  "jobs": [
+    {
+      "ko": "교사",
+      "en": "a teacher",
+      "items": [
+        ["친구에게 수학 알려 주기", "helping friends with math"],
+        ["칠판에 쓰기", "writing on the board"],
+        ["퀴즈 만들기", "making quizzes"],
+        ["책 읽어 주기", "reading books to others"],
+        ["학교 놀이하기", "playing school"],
+        ["활동 순서 설명하기", "explaining the steps of an activity"],
+        ["발표 자료 만들기", "making slides for a presentation"],
+        ["동생에게 글자 가르치기", "teaching letters to younger children"],
+        ["놀이 규칙 알려 주기", "explaining game rules"],
+        ["친구 격려하기", "encouraging my friends"]
+      ]
+    },
+    {
+      "ko": "상담사",
+      "en": "a counselor",
+      "items": [
+        ["친구 고민 들어 주기", "listening to my friends' worries"],
+        ["기분 물어보기", "asking people how they feel"],
+        ["감정 카드 고르기", "choosing feelings cards"],
+        ["위로하는 말 건네기", "saying kind words to someone who is upset"],
+        ["마음 일기 쓰기", "writing about my feelings"],
+        ["표정 보고 기분 맞히기", "guessing feelings from faces"],
+        ["다툰 친구 이야기 듣기", "listening to friends after an argument"],
+        ["고마운 점 말하기", "saying what I am thankful for"],
+        ["마음을 그림으로 표현하기", "drawing how I feel"],
+        ["친구 기분 풀어 주기", "cheering up my friends"]
+      ]
+    },
+    {
+      "ko": "사서",
+      "en": "a librarian",
+      "items": [
+        ["도서관에 가기", "going to the library"],
+        ["책 정리하기", "organizing books"],
+        ["친구에게 책 추천하기", "recommending books to friends"],
+        ["책갈피 만들기", "making bookmarks"],
+        ["책 표지 구경하기", "looking at book covers"],
+        ["작가 이름 찾아보기", "looking up authors' names"],
+        ["책 목록 만들기", "making book lists"],
+        ["주제별로 책 모으기", "grouping books by topic"],
+        ["좋아하는 구절 적기", "writing down my favorite lines"],
+        ["새로 들어온 책 살펴보기", "checking out new books"]
+      ]
+    },
+    {
+      "ko": "통역사",
+      "en": "an interpreter",
+      "items": [
+        ["영어 듣기", "listening to English"],
+        ["외국어로 인사하기", "saying hello in other languages"],
+        ["외국어 발음 따라 하기", "practicing sounds in other languages"],
+        ["영어 영상 보기", "watching videos in English"],
+        ["다른 나라 노래 부르기", "singing songs from other countries"],
+        ["같은 뜻의 표현 찾기", "finding phrases with the same meaning"],
+        ["쉬운 문장 옮겨 말하기", "translating simple sentences aloud"],
+        ["외국인에게 길 안내하는 놀이하기", "pretending to give directions to visitors"],
+        ["새로운 표현 모으기", "collecting new phrases"],
+        ["다른 나라 문화 알아보기", "learning about other cultures"]
+      ]
+    },
+    {
+      "ko": "변호사",
+      "en": "a lawyer",
+      "items": [
+        ["토론하기", "debating"],
+        ["까닭 들어 말하기", "giving reasons for my ideas"],
+        ["두 사람 의견 비교하기", "comparing two people's opinions"],
+        ["규칙 읽기", "reading rules"],
+        ["이야기 속 단서 찾기", "finding clues in stories"],
+        ["모의재판하기", "taking part in mock trials"],
+        ["설득하는 글 쓰기", "writing to persuade others"],
+        ["인물의 행동 생각하기", "thinking about characters' actions"],
+        ["공정한 규칙 만들기", "making fair rules"],
+        ["상대 의견 정리하기", "summarizing someone else's ideas"]
+      ]
+    }
+  ]
+},
+{
+  "title": "건축·만들기·기술",
+  "icon": "🛠️",
+  "common": [
+    ["물건 만들기", "making things"],
+    ["블록 조립하기", "building with blocks"],
+    ["설계도 그리기", "drawing plans"],
+    ["길이 재기", "measuring things"],
+    ["모형 만들기", "making models"],
+    ["재료 고르기", "choosing materials"],
+    ["만드는 과정 보기", "watching how things are made"],
+    ["친구와 조립하기", "building things with my friends"],
+    ["완성품 시험하기", "testing the things I make"],
+    ["고칠 곳 찾아보기", "finding things to fix"]
+  ],
+  "jobs": [
+    {
+      "ko": "건축가",
+      "en": "an architect",
+      "items": [
+        ["집 그리기", "drawing houses"],
+        ["평면도 보기", "looking at floor plans"],
+        ["블록으로 건물 짓기", "making buildings with blocks"],
+        ["멋진 건물 사진 찍기", "taking pictures of interesting buildings"],
+        ["종이로 집 만들기", "making paper houses"],
+        ["창문 위치 정하기", "choosing where windows go"],
+        ["계단 모형 만들기", "building model stairs"],
+        ["꿈의 학교 그리기", "drawing my dream school"],
+        ["다리 모양 살펴보기", "looking at bridge shapes"],
+        ["옥상 정원 상상하기", "imagining rooftop gardens"]
+      ]
+    },
+    {
+      "ko": "목수",
+      "en": "a carpenter",
+      "items": [
+        ["나무 만져 보기", "feeling different kinds of wood"],
+        ["나뭇결 비교하기", "comparing wood grain patterns"],
+        ["나무 블록 쌓기", "stacking wooden blocks"],
+        ["작은 선반 그리기", "drawing small shelves"],
+        ["목공 체험하기", "trying woodworking"],
+        ["나무 조각 맞추기", "fitting pieces of wood together"],
+        ["나무 상자 꾸미기", "decorating wooden boxes"],
+        ["가구 구경하기", "looking at furniture"],
+        ["의자 모양 비교하기", "comparing chair shapes"],
+        ["나무 장난감 만들기", "making wooden toys"]
+      ]
+    },
+    {
+      "ko": "자동차 정비사",
+      "en": "a car mechanic",
+      "items": [
+        ["자동차 모형 조립하기", "building model cars"],
+        ["바퀴 돌려 보기", "spinning wheels"],
+        ["자동차 소리 듣기", "listening to car sounds"],
+        ["차 부품 이름 알아보기", "learning the names of car parts"],
+        ["장난감 자동차 고치기", "fixing toy cars"],
+        ["엔진 모형 보기", "looking at model engines"],
+        ["타이어 무늬 살피기", "looking at tire patterns"],
+        ["자동차 박물관 가기", "visiting car museums"],
+        ["공구 모양 맞히기", "guessing tools by their shapes"],
+        ["자동차 작동 영상 보기", "watching videos about how cars work"]
+      ]
+    },
+    {
+      "ko": "발명가",
+      "en": "an inventor",
+      "items": [
+        ["불편한 점 찾기", "looking for everyday problems"],
+        ["새 물건 상상하기", "imagining new inventions"],
+        ["아이디어 노트 쓰기", "keeping an idea notebook"],
+        ["재활용품으로 만들기", "making things from recycled materials"],
+        ["두 물건 합쳐 보기", "combining two objects"],
+        ["장난감 개조하기", "changing how my toys work"],
+        ["종이 다리 시험하기", "testing paper bridges"],
+        ["발명품 이름 짓기", "naming inventions"],
+        ["여러 방법 시도하기", "trying different methods"],
+        ["친구에게 발명품 소개하기", "showing my inventions to friends"]
+      ]
+    },
+    {
+      "ko": "도예가",
+      "en": "a potter",
+      "items": [
+        ["흙 만지기", "playing with clay"],
+        ["점토 반죽하기", "kneading clay"],
+        ["찰흙으로 동물 만들기", "making clay animals"],
+        ["그릇 빚기", "shaping clay bowls"],
+        ["컵 손잡이 붙이기", "adding handles to clay cups"],
+        ["접시에 무늬 넣기", "adding patterns to plates"],
+        ["도자기 색 고르기", "choosing colors for pottery"],
+        ["물레 체험하기", "trying a pottery wheel"],
+        ["도자기 전시 보기", "visiting pottery shows"],
+        ["내가 만든 그릇에 간식 담기", "putting snacks in bowls I make"]
+      ]
+    }
+  ]
+}
+);
+</script><script>'use strict';
+const work=document.querySelector('#work'), steps=document.querySelector('#steps');
+const labels=['내 이름','직업','좋아하는 활동','영어 쓰기','꿈 카드'];
+const allJobs=groups.flatMap(g=>g.jobs.map(j=>({...j,group:g})));
+const allItems=[...new Map(groups.flatMap(g=>[...g.common,...g.jobs.flatMap(j=>j.items)]).map(p=>[p[0],p])).values()];
+const state={step:0,name:'',en:'',group:null,job:null,picks:[],more:false,hidden:false};
+const esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const q=s=>work.querySelector(s);
+function button(label,act,cls='',extra=''){return '<button type="button" class="'+cls+'" data-action="'+act+'" '+extra+'>'+esc(label)+'</button>'}
+function say(message){const box=document.querySelector('#notice');box.textContent=message;clearTimeout(say.timer);say.timer=setTimeout(()=>box.textContent='',3200)}
+function roman(name){
+ const first='g kk n d tt r m b pp s ss _ j jj ch k t p h'.split(' '),vowel='a ae ya yae eo e yeo ye o wa wae oe yo u wo we wi yu eu ui i'.split(' '),end='_ k k k n n n t l k m l l l p l m p p t t ng t t k t p t'.split(' ');
+ const family={김:'Kim',이:'Lee',박:'Park',최:'Choi',정:'Jeong',강:'Kang',윤:'Yun',장:'Jang',임:'Lim',오:'Oh',권:'Kwon',신:'Shin',한:'Han',서:'Seo',조:'Cho',안:'An',송:'Song',전:'Jeon',황:'Hwang'};
+ const cap=s=>s.charAt(0).toUpperCase()+s.slice(1);
+ function syllables(s){return cap(Array.from(s).map(c=>{const n=c.charCodeAt(0)-44032;if(n<0||n>11171)return c;return (first[Math.floor(n/588)]+vowel[Math.floor(n/28)%21]+end[n%28]).replaceAll('_','')}).join(''))}
+ const s=name.trim();if(/^[가-힣]{3}$/.test(s)&&family[s[0]])return family[s[0]]+' '+syllables(s.slice(1));
+ return s.split(/\s+/).map(syllables).join(' ');
+}
+function go(n){state.step=n;render();window.scrollTo(0,0);const h=q('h1');h.tabIndex=-1;h.focus({preventScroll:true})}
+function render(){
+ steps.innerHTML=labels.map((l,i)=>'<span '+(i===state.step?'aria-current="step"':'')+'>'+ (i+1)+' '+l+'</span>').join('');
+ [start,jobs,activities,write,card][state.step]();
+}
+function start(){work.innerHTML='<div class="cover"><div><p class="sub">Lesson 12 · Let’s Write</p><h1>나의 꿈을<br>소개해요</h1><p>좋아하는 활동과 장래 희망을 골라 영어로 나만의 꿈 노트를 완성해요.</p><form id="start"><label for="name">내 한글 이름</label><input id="name" maxlength="30" required placeholder="예) 민준" autocomplete="off" value="'+esc(state.name)+'"><div class="row"><button class="primary">활동 시작하기</button></div></form></div><div class="book" aria-hidden="true"><strong>My<br>Dream</strong></div></div>'}
+function jobs(){
+ work.innerHTML='<h1>어떤 직업을 소개할까요?</h1><p>아직 꿈이 정해지지 않았다면 오늘 소개하고 싶은 직업을 골라요.</p><label for="english">내 영문 이름</label><input id="english" maxlength="55" value="'+esc(state.en)+'"><p class="sub">평소 쓰는 영문 이름으로 고칠 수 있어요.</p><label for="search">직업 찾기</label><input id="search" type="search" placeholder="예) 수의사, 웹툰"><div id="joblist"></div><div class="row">'+button('이전','back')+'</div>';filterJobs();
+}
+function filterJobs(){
+ const term=q('#search').value.trim().toLowerCase();const jobButton=j=>button(j.ko,'job','', 'data-index="'+allJobs.indexOf(j)+'"');
+ if(term){const found=allJobs.filter(j=>(j.ko+j.en+j.group.title).toLowerCase().includes(term));q('#joblist').innerHTML='<div class="grid">'+found.map(jobButton).join('')+'</div>'+(!found.length?'다른 낱말로 찾아보세요.':'');return}
+ q('#joblist').innerHTML='<h2>관심 있는 분야</h2><div class="grid">'+groups.map((g,i)=>button(g.icon+' '+g.title,'group','group','data-index="'+i+'" aria-pressed="'+(state.group===g)+'"')).join('')+'</div><div id="groupjobs">'+(state.group?'<h2>'+esc(state.group.title)+'</h2><div class="grid">'+allJobs.filter(j=>j.group===state.group).map(jobButton).join('')+'</div>':'')+'</div>';
+}
+const related=()=>state.job.items.flatMap((p,i)=>[p,state.job.group.common[i]]);
+function itemButtons(items){return items.map(p=>button((state.picks.some(x=>x[0]===p[0])?'✓ ':'')+p[0],'pick','','data-ko="'+esc(p[0])+'" aria-pressed="'+state.picks.some(x=>x[0]===p[0])+'"')).join('')}
+function activities(){
+ work.innerHTML='<h1>무엇을 좋아하나요?</h1><p><b>'+esc(state.job.ko)+'</b>와 관련된 활동이에요. 내가 좋아하는 것 두 가지를 골라요.</p><div id="selected" class="picked"></div><div id="related" class="grid"></div>'+button(state.more?'추천 활동 접기':'예시 12개 더 보기','more')+'<details id="other"><summary>다른 활동 찾기</summary><label for="otherSearch">전체 활동에서 검색</label><input id="otherSearch" type="search" placeholder="예) 축구, 피아노"><div class="grid" id="matches"></div></details><details id="custom"><summary>직접 쓰기</summary><form id="customForm"><label for="customKo">좋아하는 활동</label><input id="customKo" required maxlength="65" placeholder="예) 종이접기"><label for="customEn">영어 표현</label><input id="customEn" required maxlength="100" placeholder="예) folding paper"><p class="sub">목록에 있는 활동은 영어가 자동으로 채워져요. 새 표현은 선생님과 함께 적어도 좋아요.</p><button>내 활동에 추가</button></form></details><div class="row">'+button('이전','back')+button('영어 문장 보기','write','primary')+'</div>';updatePicks();
+}
+function updatePicks(){
+ q('#selected').innerHTML='<b>고른 활동 '+state.picks.length+'/2</b> '+state.picks.map(p=>button(p[0]+' ×','remove','','data-ko="'+esc(p[0])+'"')).join('');
+ q('#related').innerHTML=itemButtons(related().slice(0,state.more?20:8));q('[data-action=write]').disabled=state.picks.length!==2;filterItems();
+}
+function filterItems(){const term=q('#otherSearch').value.trim();const found=allItems.filter(p=>!term||p[0].includes(term));q('#matches').innerHTML=itemButtons(found.slice(0,30))+(found.length?'':'다른 낱말로 찾아보거나 직접 써 보세요.')}
+function togglePick(p){const i=state.picks.findIndex(x=>x[0]===p[0]);if(i>=0)state.picks.splice(i,1);else if(state.picks.length===2){say('고른 활동 하나를 눌러 빼고 다시 골라요.');return false}else state.picks.push(p);updatePicks();return true}
+function lines(){return [[state.name,'My name is',state.en],...state.picks.map(p=>[p[0],'I like',p[1]]),[state.job.ko,'I want to be',state.job.en]]}
+function line([ko,prefix,en],hint,hide){return '<div class="line">'+(hint?'<small>'+esc(ko)+'</small>':'')+'<span class="en" lang="en">'+prefix+' <strong>'+esc(hide?'________':en)+'</strong>.</span></div>'}
+function write(){work.innerHTML='<h1>영어로 써 봐요</h1><p>한글과 영어를 함께 보고 교과서 173쪽에 내 소개 글을 써요.</p><details><summary>예시 글 읽기</summary><p class="sample en" lang="en">My name is Soyun.<br>I like listening to music.<br>I like playing the piano.<br>I want to be a pianist.</p></details><div class="row">'+button(state.hidden?'영어 보이기':'영어 가리기','hide')+'</div>'+lines().map((l,i)=>line(l,true,state.hidden&&i>0)).join('')+'<div class="row">'+button('이전','back')+button('내 꿈 카드 완성','card','primary')+'</div>'}
+function card(){work.innerHTML='<h1>나의 꿈 카드</h1><p>완성한 글을 읽고 교과서에 쓴 글과 비교해 보세요.</p><div class="final">'+lines().map(l=>line(l,false,false)).join('')+'</div><div class="row">'+button('수정하기','back')+button('다시하기','reset','primary')+'</div>'}
+work.addEventListener('input',e=>{switch(e.target.id){case 'english':state.en=e.target.value;break;case 'search':filterJobs();break;case 'otherSearch':filterItems();break;case 'customKo':q('#customEn').value=allItems.find(p=>p[0]===e.target.value.trim())?.[1]||'';break}});
+work.addEventListener('submit',e=>{e.preventDefault();if(e.target.id==='start'){const name=q('#name').value.trim().normalize('NFC');if(!/^[가-힣A-Za-z][가-힣A-Za-z .'-]*$/.test(name)){say('한글 이름을 입력해 주세요.');return}if(name!==state.name||!state.en.trim())state.en=roman(name);state.name=name;go(1)}else if(e.target.id==='customForm'){const ko=q('#customKo').value.trim(),en=q('#customEn').value.trim().replace(/[.!?]+$/,'');if(!ko||!/[a-z]/i.test(en)||/[가-힣]/.test(en)){say('한글 활동과 영어 표현을 확인해 주세요.');return}if(state.picks.some(p=>p[0]===ko)){say('이미 고른 활동이에요.');return}if(togglePick([ko,en])){e.target.reset();q('#custom').open=false}}});
+work.addEventListener('click',e=>{const b=e.target.closest('[data-action]');if(!b)return;switch(b.dataset.action){
+case 'group':state.group=groups[+b.dataset.index];filterJobs();q('#groupjobs').scrollIntoView({block:'nearest'});break;
+case 'job':if(!/^[A-Za-z][A-Za-z .'-]*$/.test(state.en.trim())){say('영문 이름을 확인해 주세요.');q('#english').focus();return}state.en=state.en.trim();const job=allJobs[+b.dataset.index];if(state.job!==job){state.picks=[];state.more=false}state.job=job;state.group=job.group;go(2);break;
+case 'more':state.more=!state.more;b.textContent=state.more?'추천 활동 접기':'예시 12개 더 보기';updatePicks();break;
+case 'pick':togglePick(related().find(p=>p[0]===b.dataset.ko)||allItems.find(p=>p[0]===b.dataset.ko));break;
+case 'remove':togglePick(state.picks.find(p=>p[0]===b.dataset.ko));break;
+case 'write':if(state.picks.length===2)go(3);break;
+case 'hide':state.hidden=!state.hidden;write();break;
+case 'card':go(4);break;
+case 'back':go(state.step-1);break;
+case 'reset':Object.assign(state,{name:'',en:'',group:null,job:null,picks:[],more:false,hidden:false});go(0);break;
+}});
+render();
+</script></body></html>
